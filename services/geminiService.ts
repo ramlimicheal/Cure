@@ -159,9 +159,9 @@ export const getNaturalRemedy = async ({ symptom, profile, pantryIngredients }: 
       Tone: Professional, Clinical, Reassuring, Pragmatic.
     `;
 
-    // Using gemini-3-pro-preview for advanced reasoning and medical/biological knowledge mapping
+    // Using gemini-3.5-flash for advanced reasoning and medical/biological knowledge mapping
     const response = await ai.models.generateContent({
-      model: "gemini-3-pro-preview", 
+      model: "gemini-3.5-flash", 
       contents: prompt,
       config: {
         responseMimeType: "application/json",
@@ -276,7 +276,7 @@ export const askRemedyQuestion = async (remedy: Remedy, userQuestion: string): P
         `;
 
         const response = await ai.models.generateContent({
-            model: "gemini-2.5-flash",
+            model: "gemini-3.5-flash",
             contents: prompt,
         });
 

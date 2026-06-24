@@ -1,5 +1,8 @@
 {
   "name": "Cure - Holistic Health Tracker",
   "description": "Your personal AI Naturopath and wellness tracker. Find natural remedies, manage daily treatments, and track your healing progress.",
-  "requestFramePermissions": []
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
